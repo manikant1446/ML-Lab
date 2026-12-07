@@ -1,0 +1,23 @@
+matrix=[
+    [10, 20, 30],
+    [5, 15, 25],
+    [40, 8, 12]
+]
+print("Matrix:")
+for row in matrix:
+    print(row)
+for i in range(len(matrix)):
+    print("\nrow", i + 1)
+    print("maximum =", max(matrix[i]))
+    print("minimum =", min(matrix[i]))
+
+overall_max=max(max(row) for row in matrix)
+overall_min=min(min(row) for row in matrix)
+
+print("\noverall maximum =", overall_max)
+print("overall minimum =", overall_min)
+
+trace = 0
+for i in range(len(matrix)):
+    trace+=matrix[i][i]
+print("\nTrace of Matrix=",trace)
